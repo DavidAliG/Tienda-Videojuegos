@@ -1,0 +1,166 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif, Arial; /* Fuente estilo gamer */
+    background-color: #0a0a0a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Header Estilo Clase */
+header {
+    background-color: #000;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #39ff14;
+}
+
+.logo {
+    color: #39ff14;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #39ff14;
+    text-shadow: 0 0 10px #39ff14;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    color: #39ff14;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #39ff14;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+/* Grid de Productos */
+.titulo-pagina {
+    text-align: center;
+    margin: 40px 0;
+    color: #39ff14;
+}
+
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.tarjeta {
+    background-color: #1a1a1a;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.tarjeta:hover {
+    border-color: #39ff14;
+    transform: translateY(-10px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.precio {
+    display: block;
+    font-size: 1.5rem;
+    color: #39ff14;
+    margin: 10px 0;
+}
+
+.boton-comprar {
+    background: transparent;
+    border: 1px solid #39ff14;
+    color: #39ff14;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Formulario */
+.contacto-contenedor {
+    max-width: 600px;
+    margin: 60px auto;
+    background: #111;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.formulario-gamer input, .formulario-gamer select, .formulario-gamer textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #222;
+    border: 1px solid #444;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #000;
+    font-size: 12px;
+    color: #666;
+}
